@@ -1,0 +1,22 @@
+{
+  "name": "arc-for-investors",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A sourcing engine for private companies, built into Chrome.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "test:unit": "node --test test/extension_core.test.mjs test/extension_org.test.mjs",
+    "format": "prettier --write \"extension/*.{js,css}\" \"test/*.mjs\"",
+    "sdk": "esbuild tools/sdk.entry.js --bundle --format=esm --platform=browser --target=chrome120 --minify --legal-comments=none --outfile=extension/lib/sdk.js"
+  },
+  "prettier": { "printWidth": 140, "singleQuote": true },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.22.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "1.66.1",
+    "prettier": "^3.0.0"
+  }
+}

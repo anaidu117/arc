@@ -1,0 +1,14 @@
+Arc is shared under the GNU Affero General Public License, version 3. It includes these parts made by others.
+
+lib/sdk.js
+  The official Anthropic TypeScript SDK 1.22.0, Apache License 2.0, bundled unchanged with esbuild. Copyright Anthropic.
+  The bundle also contains @opentelemetry/api (Apache License 2.0), standardwebhooks (MIT), @stablelib/base64 (MIT, copyright 2016 Dmitry Chestnykh) and fast-sha256 (public domain, Unlicense).
+
+assets/sans.woff2
+  Figtree, SIL Open Font License 1.1.
+
+filings/
+  SEC Form D filings, from the public dataset weio-ops/sec-form-d, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+  Changed: split into smaller files, trimmed to the fields Arc uses, and company websites added where one could be confirmed.
+
+The full license texts are in the licenses folder.

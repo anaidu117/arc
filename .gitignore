@@ -1,0 +1,8 @@
+node_modules/
+test/.tmp/
+.DS_Store
+*.zip
+*.crx
+*.pem
+.env*
+arc-backup-*.json
