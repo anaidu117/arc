@@ -1,0 +1,37 @@
+/* adding Arc by hand: the steps on the left, Chrome's own page on the right showing where to press */
+.add main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,5vw,96px);align-items:center;justify-content:stretch;padding-bottom:60px}
+.add h1{font-size:clamp(38px,min(3.7vw,8vh),80px);margin-bottom:28px}.phone{display:none}
+.add .disc{--d:min(120vh,64vw);left:58vw;opacity:.55}
+#steps{list-style:none;padding:0;display:grid;gap:4px}#steps li>button{display:flex;align-items:center;gap:16px;width:100%;background:none;border:0;color:var(--soft);font:600 clamp(20px,1.45vw,28px)/1.2 Figtree;padding:11px 0;text-align:left;cursor:pointer}#steps li>button:hover,#steps [aria-expanded=true]{color:var(--ink)!important}
+#steps i{flex:none;width:36px;height:36px;border-radius:50%;background:#2a2531;display:grid;place-items:center;font-style:normal;font-size:18px;color:var(--ink)}#steps .now i{background:#fff;color:#130f19}#steps .ok i{background:#3b3444;color:#fdc75c}
+#steps li>div{display:none;padding:2px 0 16px 52px;color:var(--soft);font-size:clamp(17px,1.1vw,22px)}#steps .now>div{display:block;animation:in .5s var(--ease)}#steps p{max-width:470px;margin-bottom:16px}#steps .go{display:inline-block;font-size:18px;padding:.9em 1.25em}
+#scene{border-radius:20px;overflow:hidden;background:#dfe3ea;color:#202124;box-shadow:0 40px 120px -20px #000c;font-size:16px;aspect-ratio:1.28;display:flex;flex-direction:column}
+.tabs{padding:10px 14px 0}.tabs b{display:inline-block;background:#fff;border-radius:12px 12px 0 0;padding:9px 22px;font-weight:500}
+.addr{background:#fff;display:flex;align-items:center;gap:12px;padding:10px 16px}.addr span{flex:1;background:#eef1f6;border-radius:20px;padding:9px 18px;transition:box-shadow .4s}.addr svg{width:23px;display:block;fill:none;stroke:#5f6368;stroke-width:1.8}.addr i{border-radius:9px;padding:5px;transition:box-shadow .4s}.pin{width:26px;height:26px;transition:opacity .5s,transform .5s var(--ease)}
+.page{flex:1;background:#f8f9fb;position:relative;padding:22px 26px}.head{display:flex;justify-content:space-between;align-items:center;font-size:18px}.head b{font-size:22px;font-weight:500}.dev{display:flex;align-items:center;gap:12px;border-radius:12px;padding:8px 12px;margin:-8px -12px;transition:box-shadow .4s}
+.dev i,.on{width:38px;height:21px;border-radius:12px;background:#b9bec7;position:relative;transition:background .4s;flex:none}.dev i::after,.on::after{content:"";position:absolute;width:15px;height:15px;border-radius:50%;background:#fff;left:3px;top:3px;transition:transform .4s var(--ease)}.on{background:#1a73e8}.on::after{transform:translateX(17px)}
+.load{display:flex;gap:12px;margin:22px 0;transition:opacity .4s,transform .5s var(--ease)}.load span{border:1px solid #c9ced6;border-radius:20px;padding:9px 17px;color:#1a56c4;font-weight:500;background:#fff;white-space:nowrap;transition:box-shadow .4s}
+.card{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:14px;box-shadow:0 1px 5px #0002;padding:18px;width:min(400px,100%);transition:opacity .5s,transform .6s var(--ease)}.card img{width:46px;height:46px}.card div{flex:1}.card small{display:block;color:#5f6368;font-size:15px;margin-top:4px;line-height:1.35}
+.zip{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:10px;background:#f8f9fb;font-size:20px;transition:opacity .5s}.zip svg{width:150px}.zip b{font-weight:500}
+/* what shows at each step, and where to press */
+#scene:not([data-s="1"]) .zip{opacity:0}#scene[data-s="1"] :is(.addr,.tabs){opacity:.35}
+#scene:is([data-s="1"],[data-s="2"],[data-s="3"]) .load{opacity:0;transform:translateY(-10px)}#scene:is([data-s="1"],[data-s="2"],[data-s="3"],[data-s="4"]) .card{opacity:0;transform:translateY(14px)}#scene:not([data-s="5"]) .pin{opacity:0;transform:scale(.4)}
+#scene:is([data-s="4"],[data-s="5"]) .dev i{background:#1a73e8}#scene:is([data-s="4"],[data-s="5"]) .dev i::after{transform:translateX(17px)}
+#scene[data-s="2"] .addr span,#scene[data-s="3"] .dev,#scene[data-s="4"] .load span:first-child,#scene[data-s="4"] .puz,#scene[data-s="5"] .pin{box-shadow:0 0 0 4px #f58a4b}
+.pin{border-radius:8px}
+#steps p a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}#steps .more{margin:16px 0 0}
+/* Claude or ChatGPT: one switch, and only the chosen one's words show */
+[data-with=claude] .gp,[data-with=gpt] .cl{display:none!important}
+.pick{display:inline-flex;gap:4px;background:#2a2531;border-radius:14px;padding:4px;margin-bottom:22px}.pick button{border:0;background:none;color:var(--soft);font:600 18px/1 Figtree;padding:.72em 1.15em;border-radius:10px;cursor:pointer;transition:background .2s,color .2s}.pick button:hover{color:var(--ink)}.pick [aria-pressed=true]{background:#fff;color:#130f19!important}
+#steps .pick{display:flex;width:max-content;margin-bottom:16px}
+/* connecting an assistant: the same idea, with one picture for each step */
+#scene.link{background:#17131d;color:var(--ink);position:relative;box-shadow:0 40px 120px -20px #000c,0 0 0 1px #ffffff1a;font-size:clamp(16px,1.25vw,24px)}
+.v{position:absolute;inset:0;padding:7% 8%;display:flex;flex-direction:column;justify-content:center;gap:16px;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .6s var(--ease)}
+[data-s="1"] .v1,[data-s="2"] .v2,[data-s="3"] .v3,[data-s="4"] .v4{opacity:1;transform:none}
+.v em{font-style:normal;font-weight:600;font-size:1.25em;margin-bottom:6px}.v p{display:flex;align-items:center;gap:18px;background:#241f2c;border-radius:16px;padding:18px 20px}
+.v1 p{font-weight:600;font-size:1.15em}.v1 :is(img,b){width:46px;height:46px;border-radius:12px;flex:none}.v1 b{background:#3a3443;display:grid;place-items:center;font-size:17px}
+.v code{font:500 .95em/1.6 ui-monospace,Menlo,monospace;background:#241f2c;border-radius:16px;padding:18px 20px;overflow-wrap:anywhere}.v s{text-decoration:none;color:#fdc75c}.v .out{background:none;color:var(--soft);padding-block:0}
+.v3 p>span{color:var(--soft);width:31%;flex:none}.v3 b{font-weight:400}.v3 u{margin-left:auto;flex:none;text-decoration:none;font-weight:600;background:#fff;color:#130f19;border-radius:20px;padding:8px 16px}.v3 small{font-size:1em}.v3 .hit{box-shadow:0 0 0 4px #f58a4b}
+.v q{quotes:none;align-self:flex-end;background:#3a3443;border-radius:18px;padding:16px 20px;font-weight:500}
+@media(max-width:1000px){.add{overflow:visible}.add main{grid-template-columns:1fr;gap:26px;align-content:start;padding-bottom:40px}#scene{font-size:14px;aspect-ratio:auto;min-height:330px}#scene.link{min-height:380px}.v3 small{display:none}.v3 .hit>span{width:auto;color:var(--ink)}.add .disc{display:none}.load span:nth-child(n+3){display:none}}
+@media(max-width:800px){.add main{animation:none;padding-top:6px}.phone{display:block;margin:-12px 0 20px;color:var(--soft)}.add h1{font-size:min(44px,11.2vw)}#steps li>div{padding-left:52px}.page{padding:18px}.card small{font-size:14px}}

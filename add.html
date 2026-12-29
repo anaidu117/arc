@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0b13">
+<title>Add The Chrome Extension</title>
+<meta name="description" content="Add the Arc Chrome extension in four steps.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="add.css">
+<script type="module" src="add.js"></script>
+</head>
+<body class="add" data-with="claude">
+<div class="disc" aria-hidden="true"></div>
+<header><a class="logo" href="./"><img src="assets/horizon.svg" alt="">Arc</a></header>
+<main>
+  <section>
+    <h1>Add The<br>Chrome Extension</h1>
+    <p class="phone">Arc runs in Chrome on a computer. Open this page there to add it.</p>
+    <ol id="steps">
+      <li><button aria-expanded="true"><i>1</i>Download Arc</button><div><p>Then double-click the file to open the Arc folder. Keep that folder, since Chrome runs Arc from it.</p><a class="go" id="get" href="arc.zip" download="Arc.zip">Download Arc</a></div></li>
+      <li><button aria-expanded="false"><i>2</i>Open Your Extensions Page</button><div><p>Copy this address and paste it into a new tab. Chrome does not let a website open it for you.</p><button class="go" data-copy="chrome://extensions">Copy chrome://extensions</button></div></li>
+      <li><button aria-expanded="false"><i>3</i>Turn On Developer Mode</button><div><p>The switch is at the top right of that page.</p><button class="go next">It’s On</button></div></li>
+      <li><button aria-expanded="false"><i>4</i>Load The Arc Folder</button><div><p>Press Load Unpacked and choose the Arc folder. Then press the puzzle piece beside the address bar and pin Arc.</p><button class="go next">Arc Is Added</button></div></li>
+      <li><button aria-expanded="false"><i>5</i>Screen Your First Company</button><div><p>Open a company’s website and press Arc. Select Connect AI, choose Claude or OpenAI, and paste your API key. API usage is billed apart from a <span class="cl">Claude</span><span class="gp">ChatGPT</span> plan.</p><div class="pick" role="group" aria-label="Which one you use"><button data-with="claude" aria-pressed="true">Claude</button><button data-with="gpt" aria-pressed="false">OpenAI</button></div><a class="go cl" href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener noreferrer">Get A Claude Key</a><a class="go gp" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">Get An OpenAI Key</a><p class="more"><a href="connect.html">Connect the MCP too</a></p></div></li>
+    </ol>
+  </section>
+  <div id="scene" data-s="1" aria-hidden="true">
+    <div class="tabs"><b>Extensions</b></div>
+    <div class="addr"><span>chrome://extensions</span><i class="puz"><svg viewBox="0 0 24 24"><path d="M10 4a2 2 0 1 1 4 0v1h4a1 1 0 0 1 1 1v4h-1a2 2 0 1 0 0 4h1v4a1 1 0 0 1-1 1h-4v-1a2 2 0 1 0-4 0v1H6a1 1 0 0 1-1-1v-4h1a2 2 0 1 0 0-4H5V6a1 1 0 0 1 1-1h4z"/></svg></i><img class="pin" src="assets/icon.png" alt=""></div>
+    <div class="page">
+      <div class="head"><b>Extensions</b><span class="dev">Developer mode<i></i></span></div>
+      <div class="load"><span>Load unpacked</span><span>Pack extension</span><span>Update</span></div>
+      <div class="card"><img src="assets/icon.png" alt=""><div><b>Arc</b><small>Remembers every deal and how you decide, on every page you research.</small></div><i class="on"></i></div>
+      <div class="zip"><svg viewBox="0 0 96 76"><path d="M4 14a8 8 0 0 1 8-8h22l9 10h41a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#7cb8f0"/><path d="M4 28h88v36a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8z" fill="#a5d2fa"/></svg><b>Arc</b></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

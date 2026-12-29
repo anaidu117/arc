@@ -1,0 +1,29 @@
+/* the walkthrough: one window, one line above it */
+html:has(.tour){overflow:hidden}
+.tour{height:100vh;height:100svh;overflow:hidden}
+.tour header{justify-content:space-between;z-index:3}.skip{font-size:19px;font-weight:600;padding:8px 0}.skip:hover{color:var(--soft)}
+.tour .disc{transition:transform 2.4s cubic-bezier(.5,0,.1,1),opacity 1.2s;animation:none;opacity:0}.tour.on .disc{opacity:1}
+#cap{position:absolute;left:0;right:0;top:clamp(30px,4.2vh,60px);text-align:center;font-size:clamp(34px,min(3.5vw,6.2vh),74px);font-weight:600;line-height:1.08;z-index:2;padding:0 var(--pad);pointer-events:none}
+#cap span{display:inline-block;white-space:pre;animation:word .7s var(--ease) both}#cap.bye span{animation:gone .28s ease-in both}
+@keyframes word{from{opacity:0;transform:translateY(.55em)}}@keyframes gone{to{opacity:0;transform:translateY(-.3em)}}
+#win{position:absolute;left:50%;top:0;transform-origin:0 0;border-radius:20px;overflow:hidden;background:#1b1820;box-shadow:0 40px 120px -20px #000c,0 0 0 1px #ffffff1f;transition:opacity .7s;opacity:0}
+.on #win{opacity:1}.fin #win{opacity:0;pointer-events:none}
+#bar{height:46px;display:flex;align-items:center;gap:10px;padding:0 14px 0 18px;font-size:16px;color:#d9d3dc}#bar span{flex:1}#who{width:20px;height:20px;border-radius:6px;background:50%/cover}
+#ext{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;transition:background .2s}#ext img{width:23px;height:23px;display:block}#ext.hot{background:#ffffff2e}
+#view{position:relative;overflow:hidden;background:#0e0b13}
+#cam{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.25s cubic-bezier(.45,.05,.15,1)}
+.lay{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .55s,transform .8s var(--ease);transform:scale(1.03);pointer-events:none}.lay.in{opacity:1;transform:none}
+#pop{position:absolute;right:16px;top:12px;border:0;border-radius:22px;background:#f1f3f4;box-shadow:0 30px 80px -12px #0009,0 0 0 1px #0002;opacity:0;transform:translateY(-14px) scale(.95);transform-origin:92% 0;transition:opacity .3s,transform .6s var(--ease);pointer-events:none}#pop.in{opacity:1;transform:none}
+#cur{position:absolute;left:0;top:0;width:28px;height:32px;filter:drop-shadow(0 3px 5px #0007);opacity:0;transition:opacity .3s;z-index:5;will-change:transform}#cur.in{opacity:1}
+.tap{position:absolute;width:56px;height:56px;margin:-28px;border-radius:50%;background:#fdc75c;opacity:0;animation:tap .55s ease-out;z-index:4}@keyframes tap{from{opacity:.6;transform:scale(.2)}to{opacity:0;transform:scale(1.2)}}
+/* Kalepa's home page, as it looked in December 2026 */
+#co{display:block;background:#6d5c50 url(assets/kalepa.webp) 50% 0/1280px auto no-repeat}
+#co mark{position:absolute;border-radius:6px;background:linear-gradient(#fdc75c,#fdc75c) 0 0/0 100% no-repeat;opacity:.5;mix-blend-mode:hard-light;transition:background-size .8s var(--ease)}#co mark.in{background-size:100% 100%}
+[data-n="0"]{left:339px;top:9px;width:363px;height:30px}[data-n="1"]{left:26px;top:176px;width:522px;height:108px}[data-n="2"]{left:26px;top:301px;width:506px;height:54px}
+/* the last screen is the landing page again */
+.end{position:absolute;inset:0;opacity:0;transition:opacity .8s;z-index:2;padding-top:114px}.fin .end{opacity:1}.fin #cap,.fin #ctl,.fin .skip{opacity:0;pointer-events:none}.fin main{animation:none}
+#ctl{position:absolute;left:0;right:0;bottom:clamp(16px,2.6vh,34px);display:flex;justify-content:center;align-items:center;gap:20px;z-index:3;transition:opacity .4s}#prog{display:flex;gap:8px;width:min(420px,60vw)}#prog i{flex:1;height:4px;border-radius:4px;background:#ffffff38;overflow:hidden}#prog i::after{content:"";display:block;height:100%;border-radius:4px;background:#fff;transform:scaleX(var(--p,0));transform-origin:0 50%}
+#hold{background:none;border:0;color:#fff;padding:6px;cursor:pointer}#hold svg{width:22px;height:22px;display:block;fill:currentColor}.pl,.held .pa{display:none}.held .pl{display:block}
+@media(max-width:800px){#cap{top:92px;font-size:33px}.skip{font-size:17px}#co{background-image:url(assets/kalepa-m.webp);background-size:390px auto}[data-n="0"]{left:37px;top:4px;width:316px;height:24px}[data-n="1"]{left:10px;top:164px;width:344px;height:102px}[data-n="2"]{left:10px;top:290px;width:358px;height:52px}.end .two{width:100%}.tour .disc{--d:max(0px,min(94vw,100svh - 654px))}}
+@media(prefers-reduced-motion:reduce){#cam{transform:none!important}}
+.fine{color:var(--soft);font-size:15px;max-width:620px;margin-top:26px}

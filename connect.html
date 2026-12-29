@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0b13">
+<title>Connect The MCP</title>
+<meta name="description" content="Connect Claude or ChatGPT to Arc over MCP in four steps, and have it source companies for you.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="add.css">
+<script type="module" src="site.js"></script><script type="module" src="add.js"></script>
+</head>
+<body class="add" data-with="claude">
+<div class="disc" aria-hidden="true"></div>
+<header><a class="logo" href="./"><img src="assets/horizon.svg" alt="">Arc</a></header>
+<main>
+  <section>
+    <h1>Connect<br>The MCP</h1>
+    <p class="phone">Do this on the Mac or Linux computer where you use Arc.</p>
+    <div class="pick" role="group" aria-label="Which one you use"><button data-with="claude" aria-pressed="true">Claude</button><button data-with="gpt" aria-pressed="false">ChatGPT</button></div>
+    <ol id="steps">
+      <li><button aria-expanded="true"><i>1</i>Get The Three Pieces</button><div><p>You need <a data-store href="add.html">Arc in Chrome</a>, <span class="cl"><a href="https://claude.com/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a></span><span class="gp"><a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer">Codex</a></span> and <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer">Node</a> 22 or later, on a Mac or Linux computer.<span class="gp"> The ChatGPT desktop app shares what you add to Codex. ChatGPT on the web does not.</span></p><button class="go next">I Have All Three</button></div></li>
+      <li><button aria-expanded="false"><i>2</i>Run The Setup</button><div><p>Paste this into Terminal and press Return. If your Arc folder is not in Downloads, type node and a space, then drag in mcp/install.js from that folder.</p><button class="go" data-copy="node ~/Downloads/Arc/mcp/install.js">Copy Setup Command</button></div></li>
+      <li><button aria-expanded="false"><i>3</i>Turn It On In Arc</button><div><p>In Arc, open Your Profile and press Turn On beside Share With MCP. Chrome asks you to allow it.</p><button class="go next">It’s On</button></div></li>
+      <li><button aria-expanded="false"><i>4</i><span>Ask <span class="cl">Claude</span><span class="gp">ChatGPT</span> To Source</span></button><div><p>Paste this into a new <span class="cl">Claude Code</span><span class="gp">Codex</span> chat. It uses your <span class="cl">Claude</span><span class="gp">ChatGPT</span> plan, and what it finds waits in Arc under Discover, MCP Suggestions.</p><button class="go" data-copy="Source 20 companies for me with Arc.">Copy Request</button></div></li>
+    </ol>
+  </section>
+  <div id="scene" class="link" data-s="1" aria-hidden="true">
+    <div class="v v1"><p><img src="assets/icon.png" alt="">Arc In Chrome</p><p><b>&gt;_</b><span class="cl">Claude Code</span><span class="gp">Codex</span></p><p><b>JS</b>Node</p></div>
+    <div class="v v2"><em>Terminal</em><code><s>$</s> node ~/Downloads/Arc/mcp/install.js</code><code class="out">Arc is ready to connect.<br>Added to <span class="cl">Claude Code</span><span class="gp">Codex</span>, under the name arc.</code></div>
+    <div class="v v3"><em>Your Profile</em><p><span><span class="cl">Claude</span><span class="gp">OpenAI</span></span>Connected with your own key</p><p class="hit"><span>Share With MCP</span><small>Use ChatGPT or Claude to review your pool and suggest companies</small><u>Turn On</u></p><p><span>Model</span><b><span class="cl">Haiku 5.5</span><span class="gp">GPT-6 Luna</span></b></p></div>
+    <div class="v v4"><em><span class="cl">Claude Code</span><span class="gp">Codex</span></em><q>Source 20 companies for me with Arc.</q><code class="out">Reading your thesis<br>Searching recent raises and the web<br>Leaving the good ones in Arc</code></div>
+  </div>
+</main>
+</body>
+</html>

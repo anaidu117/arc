@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0b13">
+<title>Arc, See How It Works</title>
+<meta name="description" content="A short walkthrough of Arc on a real company: one press pulls the facts and weighs them against a thesis.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="tour.css">
+<script type="module" src="site.js"></script><script type="module" src="tour.js"></script>
+</head>
+<body class="tour">
+<div class="disc" aria-hidden="true"></div>
+<header><a class="logo" href="./"><img src="assets/horizon.svg" alt="">Arc</a><a class="skip" data-dash href="demo/index.html">Skip To Dashboard</a></header>
+<h2 id="cap" role="status"></h2>
+<div id="win" aria-hidden="true">
+  <div id="bar"><i id="who"></i><span id="url"></span><b id="ext"><img src="assets/icon.png" alt=""></b></div>
+  <div id="view"><div id="cam">
+    <iframe id="app" class="lay" tabindex="-1" src="demo/index.html"></iframe>
+    <div id="co" class="lay"><mark data-n="0"></mark><mark data-n="1"></mark><mark data-n="2"></mark></div>
+    <iframe id="pop" tabindex="-1" src="demo/panel.html?side=1&tab=1"></iframe>
+    <svg id="cur" viewBox="0 0 28 32"><path d="M3 2v23l6.2-5.6 4 9.2 4.7-2-4-9H22z" fill="#fff" stroke="#130f19" stroke-width="2" stroke-linejoin="round"/></svg>
+  </div></div>
+</div>
+<main class="end" inert>
+  <h1>Your Personal<br>Sourcing Engine<br>For Private<br>Companies</h1>
+  <div class="two"><a class="go" data-dash href="demo/index.html">Open Your Dashboard</a><a class="go sub" data-store href="add.html">Add Chrome Extension</a><button class="go sub" id="again">Watch Again</button></div>
+  <p class="fine">Facts on Kalepa come from its website and the news, read in December 2026. The investor and the recommendation are examples. Kalepa has no link to Arc.</p>
+</main>
+<footer id="ctl"><div id="prog"></div><button id="hold" aria-label="Pause"><svg viewBox="0 0 24 24"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M7 4.5v15l12-7.5z"/></svg></button></footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0b13">
+<title>Get Started With Arc</title>
+<meta name="description" content="Log in or create an Arc account. It stays in your browser.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="start.css">
+<script type="module" src="site.js"></script><script type="module" src="start.js"></script>
+</head>
+<body class="start">
+<div class="disc" aria-hidden="true"></div>
+<header><a class="logo" href="./"><img src="assets/horizon.svg" alt="">Arc</a></header>
+<main>
+  <section data-v="pick"><h1>Get Started</h1><div class="col"><button class="go" data-to="new">Create An Account</button><button class="go sub" data-to="in">Log In</button></div></section>
+  <section data-v="new" hidden><h1>Create An<br>Account</h1>
+    <form class="col"><label>Name<input name="name" autocomplete="name" maxlength="80" required></label><label>Email<input name="email" type="email" autocomplete="email" maxlength="120" required></label><button class="go">Create Account</button></form>
+    <button class="go sub goog" hidden>Continue With Google</button>
+    <p class="note">Your account stays in this browser, so there is no password. Arc never receives it.</p><button class="txt" data-to="in">Log In Instead</button></section>
+  <section data-v="in" hidden><h1>Log In</h1><p class="say">There is no account in this browser yet. Accounts stay in the browser they were made in.</p><div class="col"><button class="go goog" hidden>Continue With Google</button><button class="go" data-to="new">Create An Account</button></div></section>
+  <section data-v="back" hidden><h1>Welcome<br>Back<span id="nm"></span></h1><div class="col"><a class="go" data-dash href="demo/index.html">Open Your Dashboard</a><a class="go sub" href="demo.html">Watch The Demo</a></div><button class="txt" id="out">Log Out</button></section>
+</main>
+</body>
+</html>

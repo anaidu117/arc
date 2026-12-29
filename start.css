@@ -1,0 +1,9 @@
+/* log in, or create an account */
+.start h1{margin-bottom:36px}[hidden]{display:none!important}
+.start section{width:min(460px,100%);animation:in .6s var(--ease) both}.start:has([data-v=pick]:not([hidden])) section,.start:has([data-v=back]:not([hidden])) section{width:auto}
+.col{display:grid;gap:12px;max-width:380px}.col .go,.goog{text-align:center;width:100%;max-width:380px}
+.start label{display:grid;gap:8px;font-size:18px;font-weight:500;color:var(--soft)}.start input{font:500 20px/1 Figtree;color:var(--ink);background:#2a2531;border:0;border-radius:14px;padding:.95em 1.05em;width:100%}.start input:focus{outline:2px solid #fdc75c}.start form .go{margin-top:8px}section>.goog{margin-top:12px}
+.note,.say{color:var(--soft);font-size:18px;max-width:380px}.note{margin-top:20px}.say{margin-bottom:26px;font-size:20px}
+.txt{background:none;border:0;color:var(--ink);font:600 18px/1 Figtree;padding:12px 0;margin-top:12px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.txt:hover{color:var(--soft)}
+@media(max-width:800px){.start main>section{width:100%!important}.col,.goog,.note,.say{max-width:none}.start .disc{--d:min(94vw,100svh - 560px);transition:width .5s var(--ease),height .5s var(--ease)}.start:has([data-v=new]:not([hidden])) .disc{--d:max(0px,min(94vw,100svh - 700px))}}
+@media(max-height:760px){.start h1{font-size:clamp(38px,8vh,60px);margin-bottom:22px}}
