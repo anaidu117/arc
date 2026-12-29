@@ -1,7 +1,7 @@
 <p align="center"><img src="extension/assets/icon128.png" width="96" alt=""></p>
 <h1 align="center">Arc</h1>
 <p align="center">A sourcing engine for private companies, built into Chrome.<br>Free, open source, and your data stays in your browser.</p>
-<p align="center"><a href="https://anaidu117.github.io/arc-site/"><b>Open Arc's Website</b></a></p>
+<p align="center"><a href="https://anaidu117.github.io/arc/"><b>Open Arc's Website</b></a></p>
 
 ![Arc's deal pool](docs/pool.png)
 
@@ -18,13 +18,13 @@ Press Arc on any company's website. It reads the public pages, checks SEC filing
 
 ![A company in Arc, with each fact and its source](docs/company.png)
 
-The companies in these pictures are made up.
+The companies in these pictures are real, with facts from public pages read in December 2026. The investor and the recommendations are made up, and none of the companies has a link to Arc.
 
 ## Install
 
-There is no store version yet. The [website](https://anaidu117.github.io/arc-site/add.html) walks through these steps with pictures.
+There is no store version yet. The [website](https://anaidu117.github.io/arc/add.html) walks through these steps with pictures.
 
-1. Download [Arc.zip](https://anaidu117.github.io/arc-site/arc.zip) and unzip it.
+1. Download [Arc.zip](https://anaidu117.github.io/arc/arc.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `Arc` folder.
 4. Pin Arc, open a company's website, and press it.

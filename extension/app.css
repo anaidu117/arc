@@ -5453,16 +5453,22 @@ html.art body.hi .sun {
 }
 /* a narrow window: the raise goes under the company, so the two never meet */
 @media (max-width: 620px) {
-  .lead:not(:has(.lw)) {
+  .coh {
+    flex-wrap: wrap;
+  }
+  .coh > div:nth-child(2) {
+    flex: 1 1 calc(100% - 76px);
+  }
+  .lead {
     display: grid !important;
     grid-template-columns: auto minmax(0, 1fr) auto auto;
     gap: 10px 12px;
     align-items: center;
   }
-  .lead:not(:has(.lw)) .lb {
+  .lead .lb {
     grid-column: 2/-1;
   }
-  .lead:not(:has(.lw)) .lm {
+  .lead .lm {
     grid-column: 2;
     width: auto;
     min-width: 0;

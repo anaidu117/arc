@@ -83,7 +83,7 @@ try {
   ok(await until(() => s.$('.know')), 'the full site asks for your information too');
   await shot(s, 's6-site-start');
   /* the logo leads home, and Arc's own website can open the dashboard. Another website cannot */
-  const HOME = 'https://anaidu117.github.io/arc-site/',
+  const HOME = 'https://anaidu117.github.io/arc/',
     page = '<!doctype html><p>Stand-in</p>';
   await ctx.route(
     (u) => /github\.io$/.test(u.host),

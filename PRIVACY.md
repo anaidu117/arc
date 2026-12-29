@@ -32,11 +32,11 @@ Anthropic and OpenAI handle what they receive under their own terms ([Anthropic]
 
 ## The website
 
-[Arc's website](https://anaidu117.github.io/arc-site/) is a set of plain pages on GitHub Pages, which sees visits as any web host does. It has no analytics. An account made there is a name and an email kept in that browser. It is not sent anywhere, and Log Out deletes it. If Arc is installed, the site can ask it to open your dashboard, which fills in your name and email if they are blank. The site cannot read anything from Arc.
+[Arc's website](https://anaidu117.github.io/arc/) is a set of plain pages on GitHub Pages, which sees visits as any web host does. It has no analytics. An account made there is a name and an email kept in that browser. It is not sent anywhere, and Log Out deletes it. If Arc is installed, the site can ask it to open your dashboard, which fills in your name and email if they are blank. The site cannot read anything from Arc.
 
 ## Permissions
 
-- **anaidu117.github.io/arc-site:** a small script on Arc's own website, so Get Started can open your dashboard.
+- **anaidu117.github.io/arc:** a small script on Arc's own website, so Get Started can open your dashboard.
 - **activeTab, scripting:** read the page you are on, only when you press Arc.
 - **storage, unlimitedStorage:** keep your pool.
 - **sidePanel:** show Arc beside a page.

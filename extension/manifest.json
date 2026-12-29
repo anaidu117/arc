@@ -11,7 +11,7 @@
   "host_permissions": ["https://api.anthropic.com/*", "https://api.openai.com/*", "https://api.parallel.ai/*"],
   "optional_permissions": ["nativeMessaging"],
   "optional_host_permissions": ["*://*/*"],
-  "content_scripts": [{ "matches": ["https://anaidu117.github.io/arc-site/*"], "js": ["here.js"], "run_at": "document_start" }],
+  "content_scripts": [{ "matches": ["https://anaidu117.github.io/arc/*"], "js": ["here.js"], "run_at": "document_start" }],
   "side_panel": { "default_path": "panel.html" },
   "commands": { "_execute_action": { "suggested_key": { "default": "Ctrl+Shift+L", "mac": "Command+Shift+L" } } },
   "web_accessible_resources": [{ "resources": ["panel.html"], "matches": ["<all_urls>"], "use_dynamic_url": true }],
